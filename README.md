@@ -11,4 +11,4 @@ I share plugins for **Final Fantasy XIV**, made for **[Dalamud](https://github.c
 - **[Plugins](https://github.com/FrUct1s/Plugins)** is the list of all my plugins. Add its **[one address](https://fruct1s.github.io/Plugins/)** to install them in the game.
 
 > [!NOTE]
-> **AI ([Copilot](https://ai-declaration.md/)):** Claude helps with the code + images and **[FrUct1s](https://github.com/FrUct1s)** plans, reviews and tests. In Triggernometry, this is only about the changes to the original.
+> **AI ([Pair](https://ai-declaration.md/)):** **[FrUct1s](https://github.com/FrUct1s)** and Claude create the code together. Images/Icons are generated. In Triggernometry, this is only about the changes to the original.
