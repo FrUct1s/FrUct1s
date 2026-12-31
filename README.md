@@ -1,3 +1,5 @@
+<p><img src="https://raw.githubusercontent.com/FrUct1s/FrUct1s/main/images/banner.png" width="100%" alt="A window with a rainbow glow that shows the icons of BagCheckmarks, Triggernometry, Pride Glow and the raid scripts"></p>
+
 # FrUct1s
 
 <img src="https://img.shields.io/badge/game-Final_Fantasy_XIV-1f6feb" alt="game: Final Fantasy XIV"> <img src="https://img.shields.io/badge/plugins_for-Dalamud-d73a49" alt="plugins for: Dalamud"> <img src="https://img.shields.io/badge/also_for-ACT-e36209" alt="also for: ACT"> <img src="https://img.shields.io/badge/mod_for-Windhawk-8250df" alt="mod for: Windhawk"> <a href="https://discord.com/users/73709835916414976"><img src="https://img.shields.io/badge/Discord-fruct1s-5865F2?logo=discord&logoColor=white" alt="Discord: fruct1s"></a>
