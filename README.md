@@ -14,4 +14,4 @@ I make plugins for **Final Fantasy XIV** and a mod for **Windows 11**. To instal
 - **[Pride Glow](https://github.com/FrUct1s/PrideGlow)** is a **[Windhawk](https://windhawk.net)** mod for Windows 11. It gives your windows a **rainbow glow** and **rainbow buttons**, and File Explorer a **rainbow selection**.<br><a href="https://github.com/FrUct1s/PrideGlow/releases"><img src="https://img.shields.io/github/downloads/FrUct1s/PrideGlow/total?label=downloads&color=2ea44f" alt="Number of downloads"></a>
 
 > [!NOTE]
-> **AI ([Pair](https://ai-declaration.md/)):** **[FrUct1s](https://github.com/FrUct1s)** and Claude create the code together. Images/Icons are generated. In Triggernometry, this is only about the changes to the original.
+> **AI ([Copilot](https://ai-declaration.md/)):** Claude writes most of the code, and **[FrUct1s](https://github.com/FrUct1s)** plans, reviews and tests. Images/Icons are generated. In Triggernometry, this is only about the changes to the original.
